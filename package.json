@@ -1,0 +1,14 @@
+{
+  "name": "together-budget",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check src/app.js && node --check src/supabaseClient.js",
+    "serve": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1"
+  },
+  "devDependencies": {}
+}
